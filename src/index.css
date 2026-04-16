@@ -1,0 +1,37 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #FAF8F5;
+  color: #1a1a1a;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); opacity: 0.35; }
+  50%       { transform: translateX(-50%) translateY(7px); opacity: 0.5; }
+}
+
+textarea::placeholder {
+  color: #bbb;
+  font-style: italic;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: rgba(107, 79, 160, 0.35) !important;
+  box-shadow: 0 0 0 3px rgba(107, 79, 160, 0.07);
+}
+
+button:hover:not(:disabled) {
+  background: #3d2880 !important;
+}
